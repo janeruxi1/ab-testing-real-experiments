@@ -10,10 +10,9 @@
 > **Answer:** Send the men's e-mail (**+$0.77** per customer, about $207 per 1,000 e-mailed), and expect only about half of a winning headline's lift to last.<br>
 > **Why trust it:** Analysis plans committed before the results, sample-ratio and balance checks, one 64,000-customer test and 22,743 real headline tests.
 
-Which e-mail should a retailer send, and how far can a company trust its own test results? One real
-randomized experiment (64,000 customers) is taken from analysis plan to rollout, then **22,743** real
-headline tests are read as a testing programme. Analysis plans were committed before the results, and
-CI checks every number below against the recorded results.
+One real randomized experiment (64,000 customers) is taken from analysis plan to rollout, then
+**22,743** real headline tests are read as a testing programme. Analysis plans were committed before
+the results, and CI checks every number below against the recorded results.
 
 ## Key results
 
