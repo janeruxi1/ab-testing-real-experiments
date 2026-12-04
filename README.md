@@ -6,6 +6,10 @@
 
 **[Decision memo](./reports/decision_memo.md)** · **[Live demo](https://janeruxi1-ab-testing-project.streamlit.app/)** · **[Notebooks](./notebooks/README.md)**
 
+> **Question:** Which e-mail should a retailer send, and how far can a company trust its own winning tests?<br>
+> **Answer:** Send the men's e-mail (**+$0.77** per customer, about $207 per 1,000 e-mailed), and expect only about half of a winning headline's lift to last.<br>
+> **Why trust it:** Analysis plans committed before the results, sample-ratio and balance checks, one 64,000-customer test and 22,743 real headline tests.
+
 Which e-mail should a retailer send, and how far can a company trust its own test results? One real
 randomized experiment (64,000 customers) is taken from analysis plan to rollout, then **22,743** real
 headline tests are read as a testing programme. Analysis plans were committed before the results, and
@@ -43,6 +47,12 @@ $207 per 1,000 at the assumed 40%. Drawn from the recorded results by `scripts/m
 
 *Left: each e-mail's effect on spend, with 95% intervals (grey = not distinguishable from zero).
 Middle and right: the testing programme.*
+
+## Live demo
+
+[![The live demo](./reports/figures/00_demo_screenshot.png)](https://janeruxi1-ab-testing-project.streamlit.app/)
+
+*A still of the [live demo](https://janeruxi1-ab-testing-project.streamlit.app/). The app sleeps after a few idle days; if it does, click "Yes, get this app back up" and it is ready in about a minute.*
 
 ## Appendix · StreamFlix: the full workflow on simulated data
 
